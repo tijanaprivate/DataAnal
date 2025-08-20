@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Bokeh Plot</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+    <script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-3.4.3.min.js"></script>
+    <script type="text/javascript">
+        Bokeh.set_log_level("info");
+    </script>
+  </head>
+  <body>
+    <div id="a9aa5feb-4463-4301-99cb-2df9c2b1cdbd" data-root-id="p1034" style="display: contents;"></div>
+  
+    <script type="application/json" id="adc57243-940e-4e60-9402-e8f931d0acfc">
+      {"04f8a9cf-232e-4375-bc70-7c7a9bbebaf5":{"version":"3.4.3","title":"Bokeh Application","roots":[{"type":"object","name":"Figure","id":"p1034","attributes":{"width":900,"height":500,"x_range":{"type":"object","name":"DataRange1d","id":"p1035"},"y_range":{"type":"object","name":"DataRange1d","id":"p1036"},"x_scale":{"type":"object","name":"LinearScale","id":"p1044"},"y_scale":{"type":"object","name":"LinearScale","id":"p1045"},"title":{"type":"object","name":"Title","id":"p1037","attributes":{"text":"Top 10 Countries by COVID-19 Deaths per 100,000 Inhabitants"}},"renderers":[{"type":"object","name":"TileRenderer","id":"p1062","attributes":{"tile_source":{"type":"object","name":"WMTSTileSource","id":"p1061","attributes":{"url":"https://a.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png","max_zoom":20,"attribution":"&amp;copy; &lt;a href=\"https://www.openstreetmap.org/copyright\"&gt;OpenStreetMap&lt;/a&gt; contributors &amp;copy; &lt;a href=\"https://carto.com/attributions\"&gt;CARTO&lt;/a&gt;"}}}},{"type":"object","name":"GlyphRenderer","id":"p1070","attributes":{"data_source":{"type":"object","name":"ColumnDataSource","id":"p1031","attributes":{"selected":{"type":"object","name":"Selection","id":"p1032","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1033"},"data":{"type":"map","entries":[["country",{"type":"ndarray","array":["Peru","Belgium","Spain","Italy","Montenegro"],"shape":[5],"dtype":"object","order":"little"}],["deaths_per_100k",{"type":"ndarray","array":{"type":"bytes","data":"FebPMzk0XEATGWbTdJZjQNKmA4yqXVlAHL6NZSO5WkBQirc2rGJXQA=="},"shape":[5],"dtype":"float64","order":"little"}],["deaths",{"type":"ndarray","array":{"type":"bytes","data":"RY8AAB9GAAAIugAACPwAAEYCAAA="},"shape":[5],"dtype":"int32","order":"little"}],["x",{"type":"ndarray","array":{"type":"bytes","data":"CJVVfCqXX8FIq917wB8fQYjKC5FTkxjBNhMiYVKfNEFBLdz2N2FAQQ=="},"shape":[5],"dtype":"float64","order":"little"}],["y",{"type":"ndarray","array":{"type":"bytes","data":"ihqdpEJcL8FbRnXTSgZZQQwcK4mAwVJBOcm47o8eVEGTadscKyRUQQ=="},"shape":[5],"dtype":"float64","order":"little"}]]}}},"view":{"type":"object","name":"CDSView","id":"p1071","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1072"}}},"glyph":{"type":"object","name":"Scatter","id":"p1067","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"size":{"type":"value","value":15},"line_color":{"type":"value","value":"red"},"line_alpha":{"type":"value","value":0.7},"fill_color":{"type":"value","value":"red"},"fill_alpha":{"type":"value","value":0.7},"hatch_color":{"type":"value","value":"red"},"hatch_alpha":{"type":"value","value":0.7}}},"nonselection_glyph":{"type":"object","name":"Scatter","id":"p1068","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"size":{"type":"value","value":15},"line_color":{"type":"value","value":"red"},"line_alpha":{"type":"value","value":0.1},"fill_color":{"type":"value","value":"red"},"fill_alpha":{"type":"value","value":0.1},"hatch_color":{"type":"value","value":"red"},"hatch_alpha":{"type":"value","value":0.1}}},"muted_glyph":{"type":"object","name":"Scatter","id":"p1069","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"size":{"type":"value","value":15},"line_color":{"type":"value","value":"red"},"line_alpha":{"type":"value","value":0.2},"fill_color":{"type":"value","value":"red"},"fill_alpha":{"type":"value","value":0.2},"hatch_color":{"type":"value","value":"red"},"hatch_alpha":{"type":"value","value":0.2}}}}}],"toolbar":{"type":"object","name":"Toolbar","id":"p1043","attributes":{"tools":[{"type":"object","name":"PanTool","id":"p1056"},{"type":"object","name":"WheelZoomTool","id":"p1057","attributes":{"renderers":"auto"}},{"type":"object","name":"ResetTool","id":"p1058"},{"type":"object","name":"HoverTool","id":"p1059","attributes":{"renderers":"auto","tooltips":[["Country","@country"],["Deaths per 100k","@deaths_per_100k{0.0}"],["Total Deaths","@deaths{0,0}"]]}},{"type":"object","name":"SaveTool","id":"p1060"}]}},"left":[{"type":"object","name":"MercatorAxis","id":"p1051","attributes":{"ticker":{"type":"object","name":"MercatorTicker","id":"p1052","attributes":{"mantissas":[1,2,5],"dimension":"lat"}},"formatter":{"type":"object","name":"MercatorTickFormatter","id":"p1053","attributes":{"dimension":"lat"}},"major_label_policy":{"type":"object","name":"AllLabels","id":"p1054"}}}],"below":[{"type":"object","name":"MercatorAxis","id":"p1046","attributes":{"ticker":{"type":"object","name":"MercatorTicker","id":"p1047","attributes":{"mantissas":[1,2,5],"dimension":"lon"}},"formatter":{"type":"object","name":"MercatorTickFormatter","id":"p1048","attributes":{"dimension":"lon"}},"major_label_policy":{"type":"object","name":"AllLabels","id":"p1049"}}}],"center":[{"type":"object","name":"Grid","id":"p1050","attributes":{"axis":{"id":"p1046"}}},{"type":"object","name":"Grid","id":"p1055","attributes":{"dimension":1,"axis":{"id":"p1051"}}}]}}]}}
+    </script>
+    <script type="text/javascript">
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('adc57243-940e-4e60-9402-e8f931d0acfc').textContent;
+              const render_items = [{"docid":"04f8a9cf-232e-4375-bc70-7c7a9bbebaf5","roots":{"p1034":"a9aa5feb-4463-4301-99cb-2df9c2b1cdbd"},"root_ids":["p1034"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
+                  if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
+                    embed_document(root);
+                  } else {
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
+                  }
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
+  </body>
+</html>
